@@ -146,10 +146,9 @@ const kleyder: FullstackDev = {
 | NestJS + PostgreSQL + Prisma | 🔄 Activo | ███████░░░ 70% |
 | Docker + Docker Compose | 🔄 Activo | ██████░░░░ 65% |
 | Stripe + Pagos en produccion | 📌 Aprendiendo | █████░░░░░ 50% |
-| Redis + Caching strategies | 📌 Aprendiendo | ████░░░░░░ 40% |
+| Redis + Caching strategies | 📌 Aprendiendo | ████░░░░░░ 60% |
 | Microservices + Message Queues | 🎯 Meta 2026 | ██░░░░░░░░ 20% |
 | AWS + Cloud Deployment | 🎯 Meta 2026 | █░░░░░░░░░ 15% |
-| Kubernetes + Orquestacion | 🔮 Futuro | ░░░░░░░░░░ 5% |
 
 ---
 
